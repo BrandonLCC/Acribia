@@ -8,3 +8,6 @@ La plataforma pretende enriquecer el léxico del usuario mediante sinónimos con
 
 
 enfasis en musica, matematicas, proximanete...
+
+
+Recuerda la ultima frase, recuerda la ultima palabra, (Complementarlo con iA, por ejemplo: algun enfoque, algun consejo, algun patron, mejores formas de mejorar la memoria por refuerzo. esto puede ser parte del proyecto o un proyecto aparte. 
