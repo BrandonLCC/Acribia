@@ -7,6 +7,9 @@ Proyecto enfocado en la corrección y mejora de palabras, frases y expresiones c
 La plataforma pretende enriquecer el léxico del usuario mediante sinónimos contextualizados, explicaciones lingüísticas, recomendaciones de redacción y sugerencias de expresiones más precisas. Su objetivo es convertir cada consulta en una oportunidad de aprendizaje, permitiendo que las personas mejoren su forma de escribir, amplíen su vocabulario y desarrollen progresivamente su propio criterio lingüístico.
 
 
+- Mejora tus preposiciones
+
+
 enfasis en musica, matematicas, proximanete...
 
 
