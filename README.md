@@ -16,4 +16,8 @@ enfasis en musica, matematicas, proximanete...
 Recuerda la ultima frase, recuerda la ultima palabra, (Complementarlo con iA, por ejemplo: algun enfoque, algun consejo, algun patron, mejores formas de mejorar la memoria por refuerzo. esto puede ser parte del proyecto o un proyecto aparte. 
 
 
+--- 
+
 Nueva idea: ingresas algo y te devuelve una respuesta. quiero hacer x cosa. Procesando...: te has saltado todas estas etapas, debes considerar estos temas, conceptos, etc.
+
+Deferenciacion de una ia normal con esta idea, uno ingresa una idea, y te entregan una respuesta en base a eso. Pero la idea es que uno ingrese informacion y mencionar directamente que cosas nos saltamos. (idea version beta y mal escrita)
