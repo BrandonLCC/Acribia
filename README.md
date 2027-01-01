@@ -80,18 +80,7 @@ Además de identificar estos puntos, el sistema debería explicar por qué son i
 El siguiente diagrama representa el funcionamiento que se busca desarrollar. Es una propuesta conceptual y puede cambiar durante la implementación.
 
 ```mermaid
-%%{init: {
-  "theme": "base",
-  "themeVariables": {
-    "fontSize": "11px"
-  },
-  "flowchart": {
-    "nodeSpacing": 25,
-    "rankSpacing": 25,
-    "curve": "linear",
-    "padding": 5
-  }
-}}%%
+
 flowchart TD
     A([Usuario]) --> B[Introduce una idea o problema]
     B --> C[Interpretación del planteamiento]
