@@ -20,11 +20,11 @@ Recuerda la ultima frase, recuerda la ultima palabra, (Complementarlo con iA, po
 
 <!-- Nueva idea: ingresas algo y te devuelve una respuesta. quiero hacer x cosa. Procesando...: te has saltado todas estas etapas, debes considerar estos temas, conceptos, etc. -->
 
-# Criterium
+# Acribia
 
 **Sistema inteligente de análisis crítico, evaluación de ideas y detección de omisiones.**
 
-Criterium es un proyecto orientado al análisis de ideas, problemas, objetivos y procedimientos mediante inteligencia artificial, lógica computacional y modelos de evaluación.
+Acribia es un proyecto orientado al análisis de ideas, problemas, objetivos y procedimientos mediante inteligencia artificial, lógica computacional y modelos de evaluación.
 
 Su propósito es ir más allá de las respuestas convencionales generadas por los asistentes de inteligencia artificial. En lugar de limitarse a responder una consulta o proporcionar una solución, busca examinar el planteamiento del usuario para identificar aspectos que podrían haberse pasado por alto: etapas incompletas, requisitos no considerados, contradicciones, dependencias y conocimientos previos necesarios.
 
@@ -40,7 +40,7 @@ El sistema busca que cada interacción sea una oportunidad para reconocer aquell
 
 ## ¿Qué lo diferencia?
 
-A diferencia de un asistente convencional, cuyo funcionamiento se centra principalmente en responder preguntas y generar contenido, Criterium busca evaluar la calidad y completitud del planteamiento antes de orientar al usuario.
+A diferencia de un asistente convencional, cuyo funcionamiento se centra principalmente en responder preguntas y generar contenido, Acribia busca evaluar la calidad y completitud del planteamiento antes de orientar al usuario.
 
 Su enfoque se fundamenta en tres conceptos:
 
