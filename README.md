@@ -22,46 +22,76 @@ Recuerda la ultima frase, recuerda la ultima palabra, (Complementarlo con iA, po
 
 # Acribia
 
-**Sistema inteligente de análisis crítico, evaluación de ideas y detección de omisiones.**
+**Sistema de análisis de ideas y detección de omisiones.**
 
-Acribia es un proyecto orientado al análisis de ideas, problemas, objetivos y procedimientos mediante inteligencia artificial, lógica computacional y modelos de evaluación.
+Acribia es un proyecto que busca analizar ideas, problemas y procedimientos para identificar elementos que podrían faltar en su planteamiento.
 
-Su propósito es ir más allá de las respuestas convencionales generadas por los asistentes de inteligencia artificial. En lugar de limitarse a responder una consulta o proporcionar una solución, busca examinar el planteamiento del usuario para identificar aspectos que podrían haberse pasado por alto: etapas incompletas, requisitos no considerados, contradicciones, dependencias y conocimientos previos necesarios.
+La idea es que el sistema no se limite a responder lo que el usuario pregunta, sino que también examine su planteamiento y advierta sobre aspectos que posiblemente no está considerando: etapas pendientes, requisitos, conocimientos previos, dependencias o posibles contradicciones.
 
-La plataforma pretende ayudar a las personas a construir planteamientos más completos, comprender las implicaciones de sus decisiones y desarrollar progresivamente un pensamiento más estructurado y crítico.
+Por ejemplo, si un usuario plantea que quiere desarrollar una aplicación web, Acribia podría analizar su propuesta y señalar que todavía necesita definir los usuarios, los requisitos, la estructura de datos, la arquitectura y las medidas de seguridad.
+
+El objetivo es ayudar a construir planteamientos más completos y orientar al usuario sobre qué debería considerar antes de continuar.
 
 ---
 
-## Objetivo del proyecto
+## Problema que busca resolver
 
-Desarrollar un sistema inteligente capaz de analizar planteamientos del usuario, identificar posibles omisiones y proporcionar observaciones fundamentadas que permitan mejorar la comprensión, planificación y resolución de problemas.
+Al desarrollar una idea o intentar resolver un problema, es común pasar por alto ciertos aspectos que pueden afectar el resultado.
 
-El sistema busca que cada interacción sea una oportunidad para reconocer aquello que todavía no se ha considerado, comprender por qué es importante y determinar cómo continuar.
+En ocasiones, el problema no está en la solución elegida, sino en que el planteamiento inicial está incompleto o no considera todos los elementos necesarios.
 
-## ¿Qué lo diferencia?
+Acribia busca abordar esta situación mediante un análisis que permita reconocer posibles omisiones y comprender su importancia.
 
-A diferencia de un asistente convencional, cuyo funcionamiento se centra principalmente en responder preguntas y generar contenido, Acribia busca evaluar la calidad y completitud del planteamiento antes de orientar al usuario.
+## Objetivo
 
-Su enfoque se fundamenta en tres conceptos:
+Desarrollar un sistema capaz de examinar los planteamientos del usuario, identificar aspectos que podrían faltar y entregar observaciones que ayuden a mejorar su desarrollo.
 
-| Concepto | Propósito |
-|---|---|
-| Corrección | Identificar errores o elementos incorrectos. |
-| Evaluación | Determinar el grado de coherencia y completitud de un planteamiento. |
-| Análisis de omisiones | Identificar elementos importantes que no han sido considerados. |
+## ¿Cómo funcionaría?
 
-La detección de omisiones constituye el eje central de la propuesta.
+El usuario introduce una idea, objetivo o problema. A partir de esa información, el sistema realiza un análisis y presenta los elementos que deberían revisarse.
+
+**Ejemplo:**
+
+**Entrada del usuario:**
+
+> Quiero desarrollar una aplicación web para administrar una empresa.
+
+**Posibles observaciones de Acribia:**
+
+- No se han definido los tipos de usuarios ni sus permisos.
+- No se han identificado los requisitos funcionales.
+- Falta determinar qué información almacenará el sistema.
+- No se ha considerado la seguridad de los datos.
+- No existe una planificación de las etapas de desarrollo.
+
+Además de identificar estos puntos, el sistema debería explicar por qué son importantes y cuáles conviene resolver primero.
 
 ## Funcionalidades previstas
 
-- **Detección de omisiones:** identificar etapas, requisitos o elementos que faltan en un planteamiento.
-- **Análisis de coherencia:** reconocer contradicciones, inconsistencias y supuestos no fundamentados.
-- **Identificación de conocimientos previos:** señalar conceptos que el usuario necesita comprender antes de avanzar.
-- **Análisis de dependencias:** determinar qué actividades o conocimientos deben desarrollarse previamente.
-- **Orientación progresiva:** proponer una secuencia lógica de acciones para completar un planteamiento.
-- **Justificación de observaciones:** explicar por qué cada elemento identificado es importante y qué consecuencias podría tener ignorarlo.
-- **Aprendizaje adaptativo:** considerar las dificultades y conocimientos del usuario para mejorar progresivamente las recomendaciones.
+- **Detección de omisiones:** identificar elementos, requisitos o etapas que podrían faltar.
+- **Análisis de coherencia:** reconocer contradicciones e inconsistencias en el planteamiento.
+- **Identificación de dependencias:** determinar qué conocimientos o actividades deben abordarse previamente.
+- **Orientación:** proponer próximos pasos según el contexto del problema.
+- **Explicación de observaciones:** justificar por qué un aspecto debería considerarse.
+- **Análisis contextual:** adaptar los criterios de evaluación al tipo de problema que se está examinando.
+
+## Flujo de análisis
+
+El siguiente diagrama representa el funcionamiento que se busca desarrollar. Es una propuesta conceptual y puede cambiar durante la implementación.
+
 ```mermaid
+%%{init: {
+  "theme": "base",
+  "themeVariables": {
+    "fontSize": "11px"
+  },
+  "flowchart": {
+    "nodeSpacing": 25,
+    "rankSpacing": 25,
+    "curve": "linear",
+    "padding": 5
+  }
+}}%%
 flowchart TD
     A([Usuario]) --> B[Introduce una idea o problema]
     B --> C[Interpretación del planteamiento]
@@ -84,65 +114,63 @@ flowchart TD
     K --> L[Generación de observaciones]
     L --> M[Justificación y recomendaciones]
     M --> N[Presentación de resultados]
-    N --> O([Usuario comprende qué debe considerar])
+    N --> O([Usuario revisa su planteamiento])
 ```
-    
-## Enfoque tecnológico
 
-El proyecto contempla una arquitectura híbrida que combine modelos de inteligencia artificial con mecanismos propios de evaluación y análisis.
+## Investigación tecnológica
 
-### Componentes principales
+El desarrollo contempla investigar distintas herramientas y enfoques que permitan construir el sistema.
 
-**1. Modelo de lenguaje general**
+### Inteligencia artificial
 
-Integración de modelos disponibles mediante herramientas como Ollama, encargados de interpretar las entradas del usuario, comprender el contexto y generar explicaciones.
+Se considera utilizar modelos de lenguaje para interpretar las entradas, reconocer el contexto y generar explicaciones. Entre las herramientas que se evaluarán se encuentra Ollama, para ejecutar modelos localmente.
 
-**2. Motor de evaluación propio**
+### Motor de evaluación
 
-Desarrollo de mecanismos computacionales para analizar los planteamientos mediante reglas, criterios de evaluación, lógica y estructuras de conocimiento.
+Una parte importante del proyecto será desarrollar mecanismos propios para evaluar los planteamientos. Esto podría incluir reglas, criterios, estructuras de conocimiento y algoritmos que permitan identificar elementos faltantes.
 
-**3. Modelos especializados**
+### Métodos computacionales
 
-Como evolución futura, se contempla desarrollar o adaptar modelos propios para tareas específicas, como la clasificación de omisiones, identificación de patrones y evaluación de planteamientos.
+Se investigará la aplicación de diferentes métodos según las necesidades del sistema:
 
-**4. Modelos matemáticos y computacionales**
+- **Teoría de grafos:** representar relaciones y dependencias entre actividades o conceptos.
+- **Lógica formal:** analizar relaciones y posibles contradicciones.
+- **Probabilidad:** trabajar con incertidumbre en las evaluaciones.
+- **Algoritmos de priorización:** ordenar las observaciones según su importancia.
 
-Exploración de herramientas como teoría de grafos, lógica formal, probabilidad y algoritmos de priorización para representar dependencias, evaluar relaciones y estructurar los resultados.
+### Modelos especializados
 
-## Arquitectura conceptual
+A futuro se podría investigar el entrenamiento o adaptación de modelos propios para tareas específicas, como clasificar omisiones o reconocer patrones en determinados tipos de problemas.
 
-El funcionamiento general de la plataforma contempla el siguiente flujo:
+## Áreas de aplicación
 
-1. Recepción de la idea, problema u objetivo del usuario.
-2. Interpretación y clasificación del planteamiento.
-3. Identificación de requisitos, etapas y dependencias.
-4. Evaluación de coherencia y detección de posibles omisiones.
-5. Generación de observaciones y explicaciones fundamentadas.
-6. Presentación de recomendaciones y siguientes pasos.
-
-## Visión a futuro
-
-Evolucionar hacia una plataforma multidisciplinaria capaz de analizar planteamientos de diferentes áreas del conocimiento, adaptando sus criterios de evaluación a las características de cada disciplina.
-
-Entre las áreas de expansión consideradas se encuentran:
+Aunque el desarrollo inicial deberá centrarse en un ámbito concreto, la propuesta podría extenderse a otras áreas:
 
 - Programación e ingeniería de software.
 - Matemáticas y razonamiento lógico.
-- Música y teoría musical.
 - Educación y aprendizaje.
+- Música y teoría musical.
 - Administración y gestión.
-- Resolución de problemas.
+- Planificación y resolución de problemas.
 
-También se contempla incorporar mecanismos de aprendizaje adaptativo y modelos especializados que permitan mejorar progresivamente la precisión de los análisis.
+## Proyección futura
+
+Se busca que Acribia pueda ampliar sus capacidades mediante criterios de evaluación especializados, bases de conocimiento y modelos adaptados a diferentes disciplinas.
+
+También se contempla investigar mecanismos que permitan considerar el historial de interacciones y las dificultades identificadas durante el uso del sistema.
+
+Estas posibilidades dependerán de los resultados obtenidos durante las primeras etapas de desarrollo.
 
 ---
 
 ## Estado del proyecto
 
-**En etapa de conceptualización y diseño.**
+**Etapa actual:** conceptualización e investigación.
 
-Las funcionalidades, modelos y componentes tecnológicos descritos representan objetivos de desarrollo y no necesariamente implementaciones existentes.
+El alcance, las funcionalidades y las tecnologías todavía se encuentran en evaluación. Las características descritas representan objetivos de desarrollo y no funcionalidades necesariamente implementadas.
 
-## Principio fundamental
+## Principio del proyecto
+
+Acribia busca que una idea no se evalúe únicamente por lo que contiene, sino también por aquello que podría estar faltando.
 
 Criterium no busca únicamente proporcionar respuestas. Busca identificar qué falta, explicar por qué importa y ayudar al usuario a comprender qué debería considerar antes de continuar.
